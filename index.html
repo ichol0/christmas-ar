@@ -6,10 +6,11 @@
   <meta name="theme-color" content="#101214">
   <title>开始扫描</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BBRNaCNN.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BW-4viNP.css">
+  <script type="module" crossorigin src="./assets/index-B9nnT56H.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dqx0cnoS.css">
 </head>
 <body data-mode="ready">
+  <video id="camera" autoplay muted playsinline webkit-playsinline="true" x5-playsinline="true" aria-hidden="true" hidden></video>
   <canvas id="scene" aria-hidden="true"></canvas>
   <main id="overlay">
     <section class="launch">
@@ -30,7 +31,7 @@
     </header>
     <div class="controls">
       <p class="scanning" id="guidance" role="status"></p>
-      <p class="placed">轻触一份礼物</p>
+      <p class="placed" id="hint">轻触一份礼物</p>
     </div>
     <div class="crosshair scanning" aria-hidden="true"></div>
     <section id="greeting" role="dialog" aria-modal="true" aria-labelledby="card-title" hidden>
