@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101214">
+  <title>开始扫描</title>
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-BBRNaCNN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BW-4viNP.css">
+</head>
+<body data-mode="ready">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <main id="overlay">
+    <section class="launch">
+      <button id="start-ar" disabled><span>开始扫描</span></button>
+      <div id="qr" hidden></div>
+      <p id="help" role="status"></p>
+    </section>
+    <header>
+      <button id="reset" class="placed">重新扫描</button>
+      <button id="sound" aria-label="背景音乐" aria-pressed="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+          <path class="waves" d="M16 9a5 5 0 0 1 0 6M19 5.5a9.5 9.5 0 0 1 0 13"/>
+          <path class="muted" d="m16 10 5 5m0-5-5 5"/>
+        </svg>
+      </button>
+      <button id="exit-ar">退出</button>
+    </header>
+    <div class="controls">
+      <p class="scanning" id="guidance" role="status"></p>
+      <p class="placed">轻触一份礼物</p>
+    </div>
+    <div class="crosshair scanning" aria-hidden="true"></div>
+    <section id="greeting" role="dialog" aria-modal="true" aria-labelledby="card-title" hidden>
+      <article>
+        <h2 id="card-title">圣诞快乐！</h2>
+        <div id="message"></div>
+        <div id="signature"></div>
+        <button id="replay">再选一份</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
